@@ -31,7 +31,7 @@ I'm currently building and stabalizing cross-platform and content management sys
 #### ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### Storage
-#### #### ![Supabase](https://shields.io/badge/supabase-black?logo=supabase&style=for-the-badge)
+#### ![Supabase](https://shields.io/badge/supabase-black?logo=supabase&style=for-the-badge)
 
 ## Featured Systems
 ### Sentient – Content Management Platform
