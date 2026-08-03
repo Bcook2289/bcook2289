@@ -19,6 +19,7 @@ I'm currently building and stabalizing cross-platform and content management sys
 
 ### Mobile
 ![Capacitor](https://img.shields.io/badge/Capacitor.js-6.2.1-brightgreen?style=for-the-badge&logo=capacitor)
+![React Native](https://img.shields.io/badge/-React%20native-000?&logo=React)
 
 ### Database
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
